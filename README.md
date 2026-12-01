@@ -18,7 +18,6 @@ Basys 3 FPGA with a 1 MHz processor clock. All visible delays are assembly delay
 | `TB/` | Testbenches: `TopLevelProcessor_tb.v` (every instruction), `countdown_tb.v` (Task 1), `task2a_tb.v` (Task 2a/2b), `PCUpdate_tb.v` (PC update and immediates). |
 | `Constraints/` | `TopLevelProcessor.xdc`: Basys 3 pins, 100 MHz clock, generated 1 MHz processor clock. |
 | `Assembly/` | Programs and their machine code: `program.s` (Task 1, Lab 10 countdown FSM), `task2a.s` (Task 2a/2b, recursive factorial), `test.s` (instruction test). |
-| `Report/` | Project report (PDF). |
 
 ## Memory map
 
